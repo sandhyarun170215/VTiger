@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[LE_003On Test Start executed]]>
+    </line>
+    <line>
+      <![CDATA[ORG_002On Test Start executed]]>
+    </line>
+    <line>
+      <![CDATA[ORG_002On Test Success executed]]>
+    </line>
+    <line>
+      <![CDATA[LE_003On Test Success executed]]>
+    </line>
+    <line>
+      <![CDATA[ORG_001On Test Start executed]]>
+    </line>
+    <line>
+      <![CDATA[LE_002On Test Start executed]]>
+    </line>
+    <line>
+      <![CDATA[ORG_001On Test Success executed]]>
+    </line>
+    <line>
+      <![CDATA[LE_002On Test Success executed]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-10-28T10:23:51 IST" name="Suite" finished-at="2025-10-28T10:28:29 IST" duration-ms="277905">
+    <groups>
+      <group name="Sanity">
+        <method signature="TC_005.ORG_002()[pri:0, instance:testCaseRepo.TC_005@28701274]" name="ORG_002" class="testCaseRepo.TC_005"/>
+      </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="TC_002.LE_002()[pri:0, instance:testCaseRepo.TC_002@59662a0b]" name="LE_002" class="testCaseRepo.TC_002"/>
+        <method signature="TC_004.ORG_001()[pri:0, instance:testCaseRepo.TC_004@13c9d689]" name="ORG_001" class="testCaseRepo.TC_004"/>
+      </group> <!-- Regression -->
+      <group name="Smoke">
+        <method signature="TC_003.LE_003()[pri:0, instance:testCaseRepo.TC_003@223191a6]" name="LE_003" class="testCaseRepo.TC_003"/>
+        <method signature="TC_004.ORG_001()[pri:0, instance:testCaseRepo.TC_004@13c9d689]" name="ORG_001" class="testCaseRepo.TC_004"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2025-10-28T10:23:51 IST" name="Test2" finished-at="2025-10-28T10:28:19 IST" duration-ms="267845">
+      <class name="testCaseRepo.TC_005">
+        <test-method is-config="true" signature="createDBConnection()[pri:0, instance:testCaseRepo.TC_005@28701274]" started-at="2025-10-28T10:23:51 IST" name="createDBConnection" finished-at="2025-10-28T10:23:51 IST" duration-ms="180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createDBConnection -->
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:testCaseRepo.TC_005@28701274]" started-at="2025-10-28T10:23:52 IST" name="launchBrowser" finished-at="2025-10-28T10:25:05 IST" duration-ms="72546" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:testCaseRepo.TC_005@28701274]" started-at="2025-10-28T10:25:05 IST" name="loginOperation" finished-at="2025-10-28T10:25:34 IST" duration-ms="29202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method signature="ORG_002()[pri:0, instance:testCaseRepo.TC_005@28701274]" started-at="2025-10-28T10:25:34 IST" name="ORG_002" finished-at="2025-10-28T10:26:26 IST" duration-ms="51964" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[ORG_002On Test Start executed]]>
+            </line>
+            <line>
+              <![CDATA[ORG_002On Test Success executed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- ORG_002 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:testCaseRepo.TC_005@28701274]" started-at="2025-10-28T10:26:26 IST" name="logoutOperation" finished-at="2025-10-28T10:26:46 IST" duration-ms="20053" status="FAIL">
+          <exception class="org.openqa.selenium.StaleElementReferenceException">
+            <message>
+              <![CDATA[stale element reference: stale element not found
+  (Session info: MicrosoftEdge=141.0.3537.99)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.3.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [7a47aadcc4bf54defd7f58305b6fc619, clickElement {id=f.D776FEEE0F140710D0CF6C915B2C9F47.d.1BA46CA3C9C6A10999CA04CCE84B559B.e.332}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 141.0.3537.99, fedcm:accounts: true, ms:edgeOptions: {debuggerAddress: localhost:56611}, msedge: {msedgedriverVersion: 141.0.3537.99 (1b2f83d6a142..., userDataDir: C:\Users\GFGC\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56611/devtoo..., se:cdpVersion: 141.0.3537.99, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (7a47aadcc4bf54defd7f58305b6fc619)] -> xpath: //a[text()='Sign Out']]
+Session ID: 7a47aadcc4bf54defd7f58305b6fc619]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: MicrosoftEdge=141.0.3537.99)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.3.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [7a47aadcc4bf54defd7f58305b6fc619, clickElement {id=f.D776FEEE0F140710D0CF6C915B2C9F47.d.1BA46CA3C9C6A10999CA04CCE84B559B.e.332}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 141.0.3537.99, fedcm:accounts: true, ms:edgeOptions: {debuggerAddress: localhost:56611}, msedge: {msedgedriverVersion: 141.0.3537.99 (1b2f83d6a142..., userDataDir: C:\Users\GFGC\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56611/devtoo..., se:cdpVersion: 141.0.3537.99, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (7a47aadcc4bf54defd7f58305b6fc619)] -> xpath: //a[text()='Sign Out']]
+Session ID: 7a47aadcc4bf54defd7f58305b6fc619
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy19.click(Unknown Source)
+at objectRepo.HomePage.signOutOperation(HomePage.java:71)
+at genericUtility.BaseClass.logoutOperation(BaseClass.java:80)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:833)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.StaleElementReferenceException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testCaseRepo.TC_005@28701274]" started-at="2025-10-28T10:26:46 IST" name="closeBrowser" finished-at="2025-10-28T10:26:49 IST" duration-ms="2572" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="closeDBConnection()[pri:0, instance:testCaseRepo.TC_005@28701274]" started-at="2025-10-28T10:28:29 IST" name="closeDBConnection" finished-at="2025-10-28T10:28:29 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDBConnection -->
+      </class> <!-- testCaseRepo.TC_005 -->
+      <class name="testCaseRepo.TC_004">
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:testCaseRepo.TC_004@13c9d689]" started-at="2025-10-28T10:26:49 IST" name="launchBrowser" finished-at="2025-10-28T10:27:05 IST" duration-ms="16438" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:testCaseRepo.TC_004@13c9d689]" started-at="2025-10-28T10:27:05 IST" name="loginOperation" finished-at="2025-10-28T10:27:22 IST" duration-ms="16768" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method signature="ORG_001()[pri:0, instance:testCaseRepo.TC_004@13c9d689]" started-at="2025-10-28T10:27:22 IST" name="ORG_001" finished-at="2025-10-28T10:27:59 IST" duration-ms="37193" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[ORG_001On Test Start executed]]>
+            </line>
+            <line>
+              <![CDATA[ORG_001On Test Success executed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- ORG_001 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:testCaseRepo.TC_004@13c9d689]" started-at="2025-10-28T10:27:59 IST" name="logoutOperation" finished-at="2025-10-28T10:28:16 IST" duration-ms="16835" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testCaseRepo.TC_004@13c9d689]" started-at="2025-10-28T10:28:16 IST" name="closeBrowser" finished-at="2025-10-28T10:28:19 IST" duration-ms="2837" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testCaseRepo.TC_004 -->
+    </test> <!-- Test2 -->
+    <test started-at="2025-10-28T10:23:51 IST" name="Test1" finished-at="2025-10-28T10:28:29 IST" duration-ms="277905">
+      <class name="testCaseRepo.TC_003">
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:testCaseRepo.TC_003@223191a6]" started-at="2025-10-28T10:23:52 IST" name="launchBrowser" finished-at="2025-10-28T10:25:05 IST" duration-ms="73018" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:testCaseRepo.TC_003@223191a6]" started-at="2025-10-28T10:25:05 IST" name="loginOperation" finished-at="2025-10-28T10:25:28 IST" duration-ms="22915" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method signature="LE_003()[pri:0, instance:testCaseRepo.TC_003@223191a6]" started-at="2025-10-28T10:25:28 IST" name="LE_003" finished-at="2025-10-28T10:26:45 IST" duration-ms="77506" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[LE_003On Test Start executed]]>
+            </line>
+            <line>
+              <![CDATA[LE_003On Test Success executed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- LE_003 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:testCaseRepo.TC_003@223191a6]" started-at="2025-10-28T10:26:45 IST" name="logoutOperation" finished-at="2025-10-28T10:26:54 IST" duration-ms="8575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testCaseRepo.TC_003@223191a6]" started-at="2025-10-28T10:26:54 IST" name="closeBrowser" finished-at="2025-10-28T10:27:02 IST" duration-ms="7992" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testCaseRepo.TC_003 -->
+      <class name="testCaseRepo.TC_002">
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:testCaseRepo.TC_002@59662a0b]" started-at="2025-10-28T10:27:02 IST" name="launchBrowser" finished-at="2025-10-28T10:27:21 IST" duration-ms="18839" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:testCaseRepo.TC_002@59662a0b]" started-at="2025-10-28T10:27:21 IST" name="loginOperation" finished-at="2025-10-28T10:27:37 IST" duration-ms="16143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method signature="LE_002()[pri:0, instance:testCaseRepo.TC_002@59662a0b]" started-at="2025-10-28T10:27:37 IST" name="LE_002" finished-at="2025-10-28T10:28:18 IST" duration-ms="40517" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[LE_002On Test Start executed]]>
+            </line>
+            <line>
+              <![CDATA[LE_002On Test Success executed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- LE_002 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:testCaseRepo.TC_002@59662a0b]" started-at="2025-10-28T10:28:18 IST" name="logoutOperation" finished-at="2025-10-28T10:28:28 IST" duration-ms="10372" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testCaseRepo.TC_002@59662a0b]" started-at="2025-10-28T10:28:28 IST" name="closeBrowser" finished-at="2025-10-28T10:28:29 IST" duration-ms="856" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testCaseRepo.TC_002 -->
+    </test> <!-- Test1 -->
+  </suite> <!-- Suite -->
+</testng-results>
